@@ -172,8 +172,8 @@
   .sheet-section{ margin-top: 18px; }
   .sheet-label{ font-size: 11px; color: var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:8px; font-weight:600; }
 
-  .seg-control{ display:flex; gap:6px; background: var(--bg); border-radius: 10px; padding:4px; }
-  .seg-btn{ flex:1; text-align:center; padding:9px 4px; border-radius:8px; font-size:13px; font-weight:600; color:var(--text-dim); cursor:pointer; }
+  .seg-control{ display:flex; gap:6px; background: var(--bg); border-radius: 10px; padding:4px; flex-wrap: wrap; }
+  .seg-btn{ flex:1; min-width: calc(50% - 10px); text-align:center; padding:9px 4px; border-radius:8px; font-size:13px; font-weight:600; color:var(--text-dim); cursor:pointer; }
   .seg-btn.active{ background: var(--accent); color:#0e1015; }
 
   input[type=text], input[type=time], select, textarea{
@@ -818,8 +818,8 @@ function openKeySheet(num){
   if(!st.fora){
     // FORM DE RETIRADA
     const opcoesQuem = k.quemRetira === 'morador'
-      ? ['Morador','Zelador','Manutenção','Síndico']
-      : ['Zelador','Manutenção','Síndico'];
+      ? ['Morador','Zelador','Manutenção','Prestador de Serviço','Síndico']
+      : ['Zelador','Manutenção','Prestador de Serviço','Síndico'];
 
     sheet.innerHTML = `
       <div class="sheet-handle"></div>

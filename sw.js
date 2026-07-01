@@ -1,7 +1,7 @@
 // Service Worker — Controle de Chaves
 // Estratégia: network-first com fallback para cache (funciona offline)
 
-const CACHE_NAME = 'controle-chaves-v3';
+const CACHE_NAME = 'controle-chaves-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
